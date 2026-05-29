@@ -26,13 +26,13 @@ export default function Home() {
     const rect = card.getBoundingClientRect();
     const x = e.clientX - rect.left;
     const y = e.clientY - rect.top;
-    
+
     const centerX = rect.width / 2;
     const centerY = rect.height / 2;
-    
+
     const rotateX = (y - centerY) / 20;
     const rotateY = (centerX - x) / 20;
-    
+
     card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
   };
 
@@ -66,15 +66,15 @@ export default function Home() {
           <span className="w-2 h-2 rounded-full bg-primary-fixed-dim animate-ping"></span>
           <span className="font-label-sm text-label-sm text-on-surface-variant tracking-widest uppercase">Open for Innovation</span>
         </div>
-        
+
         <h1 className="font-headline-xl text-[64px] md:text-headline-xl mb-6 bg-gradient-to-b from-primary to-primary-fixed-dim bg-clip-text text-transparent drop-shadow-2xl">
-          SHREY GIRI
+          SHREY KUMAR GIRI
         </h1>
-        
+
         <p className="font-headline-md text-headline-md md:text-headline-md text-on-surface-variant max-w-2xl mb-12 opacity-90">
           IT Student at AKGEC <span className="text-primary-fixed-dim mx-2">|</span> Future Innovator
         </p>
-        
+
         <div className="flex flex-col md:flex-row gap-6 items-center">
           <Link href="/projects" className="glow-button bg-primary-fixed-dim text-on-primary-fixed px-10 py-5 rounded-xl font-label-md text-label-md uppercase tracking-widest flex items-center gap-3">
             View My Work
@@ -88,7 +88,7 @@ export default function Home() {
 
         {/* Bento Preview Hint */}
         <div className="mt-32 w-full grid grid-cols-1 md:grid-cols-3 gap-6 opacity-0 translate-y-10 animate-fade-in-up">
-          <div 
+          <div
             className="glass-card p-8 rounded-3xl text-left hover:border-primary-fixed-dim/40 transition-all group"
             onMouseMove={handleMouseMove}
             onMouseLeave={handleMouseLeave}
@@ -97,8 +97,8 @@ export default function Home() {
             <h3 className="font-headline-md text-headline-md text-primary-fixed-dim mb-2">3D Architecture</h3>
             <p className="font-body-md text-body-md text-on-surface-variant">Designing digital dimensions where physics is only a suggestion.</p>
           </div>
-          
-          <div 
+
+          <div
             className="glass-card p-8 rounded-3xl text-left hover:border-primary-fixed-dim/40 transition-all group"
             onMouseMove={handleMouseMove}
             onMouseLeave={handleMouseLeave}
@@ -107,8 +107,8 @@ export default function Home() {
             <h3 className="font-headline-md text-headline-md text-primary-fixed-dim mb-2">Systems Logic</h3>
             <p className="font-body-md text-body-md text-on-surface-variant">Clean, robust information technology infrastructures built for scale.</p>
           </div>
-          
-          <div 
+
+          <div
             className="glass-card p-8 rounded-3xl text-left hover:border-primary-fixed-dim/40 transition-all group"
             onMouseMove={handleMouseMove}
             onMouseLeave={handleMouseLeave}
@@ -119,7 +119,7 @@ export default function Home() {
           </div>
         </div>
       </div>
-      
+
       {/* Spacer to push content before skills section if they scroll down */}
       <div className="h-[160px] w-full"></div>
 
@@ -127,7 +127,7 @@ export default function Home() {
       <section className="relative w-full max-w-7xl mx-auto px-6 md:px-20 mb-[160px]" id="skills">
         <div className="flex flex-col md:flex-row gap-12 items-start">
           <div className="md:w-1/3">
-            <h2 className="font-headline-lg text-headline-lg mb-6 text-primary-fixed-dim">Technical<br/>Mastery</h2>
+            <h2 className="font-headline-lg text-headline-lg mb-6 text-primary-fixed-dim">Technical<br />Mastery</h2>
             <p className="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
               Forging digital experiences through high-performance code and cloud architecture. My stack is focused on scalability and real-time interaction.
             </p>
@@ -143,7 +143,7 @@ export default function Home() {
               </div>
               <p className="font-body-md text-body-md text-on-surface-variant">Advanced React, Node.js, and Three.js environments.</p>
             </div>
-            
+
             <div className="glass-card p-8 rounded-xl flex flex-col gap-4">
               <div className="flex justify-between items-center">
                 <span className="font-headline-md text-headline-md">Python</span>
@@ -154,7 +154,7 @@ export default function Home() {
               </div>
               <p className="font-body-md text-body-md text-on-surface-variant">Data science, automation scripts, and Django APIs.</p>
             </div>
-            
+
             <div className="glass-card p-8 rounded-xl flex flex-col gap-4">
               <div className="flex justify-between items-center">
                 <span className="font-headline-md text-headline-md">C++</span>
@@ -165,7 +165,7 @@ export default function Home() {
               </div>
               <p className="font-body-md text-body-md text-on-surface-variant">High-performance algorithms and competitive programming.</p>
             </div>
-            
+
             <div className="glass-card p-8 rounded-xl flex flex-col gap-4">
               <div className="flex justify-between items-center">
                 <span className="font-headline-md text-headline-md">AWS</span>
@@ -184,7 +184,7 @@ export default function Home() {
       <section id="profiles" className="w-full max-w-7xl mx-auto px-6 md:px-20 pb-20">
         <h3 className="font-headline-lg text-headline-lg mb-12 text-center text-secondary-fixed-dim">Digital Identity</h3>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          <Link href="#" className="glass-card group p-10 rounded-2xl flex flex-col items-center text-center gap-6 relative overflow-hidden">
+          <Link href="https://github.com/giri-shrey-2201/" target="_blank" className="glass-card group p-10 rounded-2xl flex flex-col items-center text-center gap-6 relative overflow-hidden">
             <div className="absolute inset-0 bg-primary-fixed-dim/5 opacity-0 group-hover:opacity-100 transition-opacity"></div>
             <span className="material-symbols-outlined text-6xl text-primary-fixed-dim">terminal</span>
             <div>
@@ -193,7 +193,7 @@ export default function Home() {
             </div>
             <span className="font-label-md text-label-md uppercase tracking-widest text-primary-fixed-dim group-hover:underline">View Profile</span>
           </Link>
-          
+
           <Link href="#" className="glass-card group p-10 rounded-2xl flex flex-col items-center text-center gap-6 relative overflow-hidden">
             <div className="absolute inset-0 bg-secondary-container/5 opacity-0 group-hover:opacity-100 transition-opacity"></div>
             <span className="material-symbols-outlined text-6xl text-secondary-fixed-dim">code_blocks</span>
@@ -203,7 +203,7 @@ export default function Home() {
             </div>
             <span className="font-label-md text-label-md uppercase tracking-widest text-secondary-fixed-dim group-hover:underline">View Profile</span>
           </Link>
-          
+
           <Link href="#" className="glass-card group p-10 rounded-2xl flex flex-col items-center text-center gap-6 relative overflow-hidden">
             <div className="absolute inset-0 bg-primary-container/5 opacity-0 group-hover:opacity-100 transition-opacity"></div>
             <span className="material-symbols-outlined text-6xl text-primary-fixed-dim">person_search</span>

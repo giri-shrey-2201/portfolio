@@ -16,7 +16,7 @@ const sora = Sora({
 
 export const metadata: Metadata = {
   title: "S.GIRI | Portfolio",
-  description: "Portfolio of Shrey Giri - IT Student at AKGEC | Future Innovator",
+  description: "Portfolio of Shrey Kumar Giri - IT Student at AKGEC | Future Innovator",
 };
 
 export default function RootLayout({
