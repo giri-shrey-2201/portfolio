@@ -4,6 +4,8 @@ import Link from "next/link";
 import { useState } from "react";
 
 export default function Navigation() {
+  const [showContact, setShowContact] = useState(false);
+
   return (
     <>
       {/* TopAppBar */}
@@ -17,7 +19,7 @@ export default function Navigation() {
             <Link href="/" className="font-label-md text-label-md text-primary-fixed-dim font-bold transition-colors duration-300">Home</Link>
             <Link href="/projects" className="font-label-md text-label-md text-on-surface-variant hover:text-secondary-fixed-dim transition-colors duration-300">Projects</Link>
             <Link href="#skills" className="font-label-md text-label-md text-on-surface-variant hover:text-secondary-fixed-dim transition-colors duration-300">Skills</Link>
-            <Link href="#contact" className="font-label-md text-label-md text-on-surface-variant hover:text-secondary-fixed-dim transition-colors duration-300">Contact</Link>
+            <button onClick={() => setShowContact(true)} className="font-label-md text-label-md text-on-surface-variant hover:text-secondary-fixed-dim transition-colors duration-300 cursor-pointer">Contact</button>
           </nav>
           <button className="md:hidden text-on-surface-variant">
             <span className="material-symbols-outlined">menu</span>
@@ -39,11 +41,35 @@ export default function Navigation() {
           <span className="material-symbols-outlined">terminal</span>
           <span className="font-label-sm text-label-sm">Skills</span>
         </Link>
-        <Link href="#contact" className="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-variant/30 transition-all">
+        <button onClick={() => setShowContact(true)} className="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-variant/30 transition-all cursor-pointer py-1 px-4 rounded-xl">
           <span className="material-symbols-outlined">mail</span>
           <span className="font-label-sm text-label-sm">Contact</span>
-        </Link>
+        </button>
       </nav>
+      {/* Contact Modal Sheet */}
+      {showContact && (
+        <div className="fixed inset-0 z-[100] flex items-center justify-center bg-black/60 backdrop-blur-sm transition-opacity">
+          <div className="glass-card p-10 rounded-3xl flex flex-col items-center text-center gap-6 relative overflow-hidden max-w-sm w-full mx-4 shadow-2xl animate-fade-in-up">
+            <button 
+              onClick={() => setShowContact(false)} 
+              className="absolute top-4 right-4 text-on-surface-variant hover:text-primary-fixed-dim transition-colors"
+            >
+              <span className="material-symbols-outlined">close</span>
+            </button>
+            <span className="material-symbols-outlined text-6xl text-primary-fixed-dim">call</span>
+            <div>
+              <h4 className="font-headline-md text-headline-md text-primary-fixed-dim">Contact Me</h4>
+              <p className="font-body-md text-body-md text-on-surface-variant mt-2">Feel free to reach out directly.</p>
+            </div>
+            <a href="tel:8299230451" className="font-headline-lg text-headline-lg text-on-surface tracking-wider mt-2 hover:text-secondary-fixed-dim transition-colors">
+              +91 8299230451
+            </a>
+            <a href="tel:8299230451" className="glow-button mt-4 bg-primary-fixed-dim text-on-primary-fixed px-8 py-3 rounded-xl font-label-md text-label-md uppercase tracking-widest flex items-center gap-3">
+              Call Now
+            </a>
+          </div>
+        </div>
+      )}
     </>
   );
 }
